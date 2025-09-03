@@ -1,0 +1,826 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		D6180A4D2E675C3F00A44178 /* TwitterAPIKit in Frameworks */ = {isa = PBXBuildFile; productRef = D6180A4C2E675C3F00A44178 /* TwitterAPIKit */; };
+		D6180A502E67B6AF00A44178 /* FirebaseAI in Frameworks */ = {isa = PBXBuildFile; productRef = D6180A4F2E67B6AF00A44178 /* FirebaseAI */; };
+		D6180A522E67B6AF00A44178 /* FirebaseAnalytics in Frameworks */ = {isa = PBXBuildFile; productRef = D6180A512E67B6AF00A44178 /* FirebaseAnalytics */; };
+		D6180A542E67B6AF00A44178 /* FirebaseAnalyticsCore in Frameworks */ = {isa = PBXBuildFile; productRef = D6180A532E67B6AF00A44178 /* FirebaseAnalyticsCore */; };
+		D6180A562E67B6AF00A44178 /* FirebaseAnalyticsIdentitySupport in Frameworks */ = {isa = PBXBuildFile; productRef = D6180A552E67B6AF00A44178 /* FirebaseAnalyticsIdentitySupport */; };
+		D6180A582E67B6AF00A44178 /* FirebaseAppCheck in Frameworks */ = {isa = PBXBuildFile; productRef = D6180A572E67B6AF00A44178 /* FirebaseAppCheck */; };
+		D6180A5A2E67B6AF00A44178 /* FirebaseAppDistribution-Beta in Frameworks */ = {isa = PBXBuildFile; productRef = D6180A592E67B6AF00A44178 /* FirebaseAppDistribution-Beta */; };
+		D6180A5C2E67B6AF00A44178 /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = D6180A5B2E67B6AF00A44178 /* FirebaseAuth */; };
+		D6180A5E2E67B6AF00A44178 /* FirebaseAuthCombine-Community in Frameworks */ = {isa = PBXBuildFile; productRef = D6180A5D2E67B6AF00A44178 /* FirebaseAuthCombine-Community */; };
+		D6180A602E67B6AF00A44178 /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = D6180A5F2E67B6AF00A44178 /* FirebaseCore */; };
+		D6180A622E67B6AF00A44178 /* FirebaseCrashlytics in Frameworks */ = {isa = PBXBuildFile; productRef = D6180A612E67B6AF00A44178 /* FirebaseCrashlytics */; };
+		D6180A642E67B6AF00A44178 /* FirebaseDatabase in Frameworks */ = {isa = PBXBuildFile; productRef = D6180A632E67B6AF00A44178 /* FirebaseDatabase */; };
+		D6180A662E67B6AF00A44178 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = D6180A652E67B6AF00A44178 /* FirebaseFirestore */; };
+		D6180A682E67B6AF00A44178 /* FirebaseFirestoreCombine-Community in Frameworks */ = {isa = PBXBuildFile; productRef = D6180A672E67B6AF00A44178 /* FirebaseFirestoreCombine-Community */; };
+		D6180A6A2E67B6AF00A44178 /* FirebaseFunctions in Frameworks */ = {isa = PBXBuildFile; productRef = D6180A692E67B6AF00A44178 /* FirebaseFunctions */; };
+		D6180A6C2E67B6AF00A44178 /* FirebaseFunctionsCombine-Community in Frameworks */ = {isa = PBXBuildFile; productRef = D6180A6B2E67B6AF00A44178 /* FirebaseFunctionsCombine-Community */; };
+		D6180A6E2E67B6AF00A44178 /* FirebaseInAppMessaging-Beta in Frameworks */ = {isa = PBXBuildFile; productRef = D6180A6D2E67B6AF00A44178 /* FirebaseInAppMessaging-Beta */; };
+		D6180A702E67B6AF00A44178 /* FirebaseInstallations in Frameworks */ = {isa = PBXBuildFile; productRef = D6180A6F2E67B6AF00A44178 /* FirebaseInstallations */; };
+		D6180A722E67B6AF00A44178 /* FirebaseMessaging in Frameworks */ = {isa = PBXBuildFile; productRef = D6180A712E67B6AF00A44178 /* FirebaseMessaging */; };
+		D6180A742E67B6AF00A44178 /* FirebaseMLModelDownloader in Frameworks */ = {isa = PBXBuildFile; productRef = D6180A732E67B6AF00A44178 /* FirebaseMLModelDownloader */; };
+		D6180A762E67B6AF00A44178 /* FirebasePerformance in Frameworks */ = {isa = PBXBuildFile; productRef = D6180A752E67B6AF00A44178 /* FirebasePerformance */; };
+		D6180A782E67B6B000A44178 /* FirebaseRemoteConfig in Frameworks */ = {isa = PBXBuildFile; productRef = D6180A772E67B6B000A44178 /* FirebaseRemoteConfig */; };
+		D6180A7A2E67B6B000A44178 /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = D6180A792E67B6B000A44178 /* FirebaseStorage */; };
+		D6180A7C2E67B6B000A44178 /* FirebaseStorageCombine-Community in Frameworks */ = {isa = PBXBuildFile; productRef = D6180A7B2E67B6B000A44178 /* FirebaseStorageCombine-Community */; };
+		D61C59852E664F32002860AC /* SharedUI in Frameworks */ = {isa = PBXBuildFile; productRef = D61C59842E664F32002860AC /* SharedUI */; };
+		D632F6762E6510D6002C347C /* IQKeyboardManagerSwift in Frameworks */ = {isa = PBXBuildFile; productRef = D632F6752E6510D6002C347C /* IQKeyboardManagerSwift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		D632F5C12E6506AC002C347C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D632F5A22E6506AA002C347C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D632F5A92E6506AA002C347C;
+			remoteInfo = TwitterCounterIOSTask;
+		};
+		D632F5CB2E6506AC002C347C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D632F5A22E6506AA002C347C /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D632F5A92E6506AA002C347C;
+			remoteInfo = TwitterCounterIOSTask;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		D632F5AA2E6506AA002C347C /* TwitterCounterIOSTask.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TwitterCounterIOSTask.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D632F5C02E6506AC002C347C /* TwitterCounterIOSTaskTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TwitterCounterIOSTaskTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D632F5CA2E6506AC002C347C /* TwitterCounterIOSTaskUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TwitterCounterIOSTaskUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		D632F5D22E6506AC002C347C /* Exceptions for "TwitterCounterIOSTask" folder in "TwitterCounterIOSTask" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+				SharedUI,
+			);
+			target = D632F5A92E6506AA002C347C /* TwitterCounterIOSTask */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		D632F5AC2E6506AA002C347C /* TwitterCounterIOSTask */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				D632F5D22E6506AC002C347C /* Exceptions for "TwitterCounterIOSTask" folder in "TwitterCounterIOSTask" target */,
+			);
+			path = TwitterCounterIOSTask;
+			sourceTree = "<group>";
+		};
+		D632F5C32E6506AC002C347C /* TwitterCounterIOSTaskTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = TwitterCounterIOSTaskTests;
+			sourceTree = "<group>";
+		};
+		D632F5CD2E6506AC002C347C /* TwitterCounterIOSTaskUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = TwitterCounterIOSTaskUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D632F5A72E6506AA002C347C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D6180A6A2E67B6AF00A44178 /* FirebaseFunctions in Frameworks */,
+				D6180A582E67B6AF00A44178 /* FirebaseAppCheck in Frameworks */,
+				D6180A5C2E67B6AF00A44178 /* FirebaseAuth in Frameworks */,
+				D6180A7A2E67B6B000A44178 /* FirebaseStorage in Frameworks */,
+				D632F6762E6510D6002C347C /* IQKeyboardManagerSwift in Frameworks */,
+				D6180A542E67B6AF00A44178 /* FirebaseAnalyticsCore in Frameworks */,
+				D6180A502E67B6AF00A44178 /* FirebaseAI in Frameworks */,
+				D6180A562E67B6AF00A44178 /* FirebaseAnalyticsIdentitySupport in Frameworks */,
+				D6180A742E67B6AF00A44178 /* FirebaseMLModelDownloader in Frameworks */,
+				D6180A5E2E67B6AF00A44178 /* FirebaseAuthCombine-Community in Frameworks */,
+				D6180A4D2E675C3F00A44178 /* TwitterAPIKit in Frameworks */,
+				D6180A722E67B6AF00A44178 /* FirebaseMessaging in Frameworks */,
+				D6180A662E67B6AF00A44178 /* FirebaseFirestore in Frameworks */,
+				D6180A682E67B6AF00A44178 /* FirebaseFirestoreCombine-Community in Frameworks */,
+				D6180A6E2E67B6AF00A44178 /* FirebaseInAppMessaging-Beta in Frameworks */,
+				D6180A6C2E67B6AF00A44178 /* FirebaseFunctionsCombine-Community in Frameworks */,
+				D6180A7C2E67B6B000A44178 /* FirebaseStorageCombine-Community in Frameworks */,
+				D6180A782E67B6B000A44178 /* FirebaseRemoteConfig in Frameworks */,
+				D6180A522E67B6AF00A44178 /* FirebaseAnalytics in Frameworks */,
+				D6180A622E67B6AF00A44178 /* FirebaseCrashlytics in Frameworks */,
+				D6180A762E67B6AF00A44178 /* FirebasePerformance in Frameworks */,
+				D61C59852E664F32002860AC /* SharedUI in Frameworks */,
+				D6180A602E67B6AF00A44178 /* FirebaseCore in Frameworks */,
+				D6180A642E67B6AF00A44178 /* FirebaseDatabase in Frameworks */,
+				D6180A5A2E67B6AF00A44178 /* FirebaseAppDistribution-Beta in Frameworks */,
+				D6180A702E67B6AF00A44178 /* FirebaseInstallations in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D632F5BD2E6506AC002C347C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D632F5C72E6506AC002C347C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D632F5A12E6506AA002C347C = {
+			isa = PBXGroup;
+			children = (
+				D632F5AC2E6506AA002C347C /* TwitterCounterIOSTask */,
+				D632F5C32E6506AC002C347C /* TwitterCounterIOSTaskTests */,
+				D632F5CD2E6506AC002C347C /* TwitterCounterIOSTaskUITests */,
+				D632F6742E6510D6002C347C /* Frameworks */,
+				D632F5AB2E6506AA002C347C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D632F5AB2E6506AA002C347C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D632F5AA2E6506AA002C347C /* TwitterCounterIOSTask.app */,
+				D632F5C02E6506AC002C347C /* TwitterCounterIOSTaskTests.xctest */,
+				D632F5CA2E6506AC002C347C /* TwitterCounterIOSTaskUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D632F6742E6510D6002C347C /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D632F5A92E6506AA002C347C /* TwitterCounterIOSTask */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D632F5D32E6506AC002C347C /* Build configuration list for PBXNativeTarget "TwitterCounterIOSTask" */;
+			buildPhases = (
+				D632F5A62E6506AA002C347C /* Sources */,
+				D632F5A72E6506AA002C347C /* Frameworks */,
+				D632F5A82E6506AA002C347C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				D632F5AC2E6506AA002C347C /* TwitterCounterIOSTask */,
+			);
+			name = TwitterCounterIOSTask;
+			packageProductDependencies = (
+				D632F6752E6510D6002C347C /* IQKeyboardManagerSwift */,
+				D61C59842E664F32002860AC /* SharedUI */,
+				D6180A4C2E675C3F00A44178 /* TwitterAPIKit */,
+				D6180A4F2E67B6AF00A44178 /* FirebaseAI */,
+				D6180A512E67B6AF00A44178 /* FirebaseAnalytics */,
+				D6180A532E67B6AF00A44178 /* FirebaseAnalyticsCore */,
+				D6180A552E67B6AF00A44178 /* FirebaseAnalyticsIdentitySupport */,
+				D6180A572E67B6AF00A44178 /* FirebaseAppCheck */,
+				D6180A592E67B6AF00A44178 /* FirebaseAppDistribution-Beta */,
+				D6180A5B2E67B6AF00A44178 /* FirebaseAuth */,
+				D6180A5D2E67B6AF00A44178 /* FirebaseAuthCombine-Community */,
+				D6180A5F2E67B6AF00A44178 /* FirebaseCore */,
+				D6180A612E67B6AF00A44178 /* FirebaseCrashlytics */,
+				D6180A632E67B6AF00A44178 /* FirebaseDatabase */,
+				D6180A652E67B6AF00A44178 /* FirebaseFirestore */,
+				D6180A672E67B6AF00A44178 /* FirebaseFirestoreCombine-Community */,
+				D6180A692E67B6AF00A44178 /* FirebaseFunctions */,
+				D6180A6B2E67B6AF00A44178 /* FirebaseFunctionsCombine-Community */,
+				D6180A6D2E67B6AF00A44178 /* FirebaseInAppMessaging-Beta */,
+				D6180A6F2E67B6AF00A44178 /* FirebaseInstallations */,
+				D6180A712E67B6AF00A44178 /* FirebaseMessaging */,
+				D6180A732E67B6AF00A44178 /* FirebaseMLModelDownloader */,
+				D6180A752E67B6AF00A44178 /* FirebasePerformance */,
+				D6180A772E67B6B000A44178 /* FirebaseRemoteConfig */,
+				D6180A792E67B6B000A44178 /* FirebaseStorage */,
+				D6180A7B2E67B6B000A44178 /* FirebaseStorageCombine-Community */,
+			);
+			productName = TwitterCounterIOSTask;
+			productReference = D632F5AA2E6506AA002C347C /* TwitterCounterIOSTask.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D632F5BF2E6506AC002C347C /* TwitterCounterIOSTaskTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D632F5D82E6506AC002C347C /* Build configuration list for PBXNativeTarget "TwitterCounterIOSTaskTests" */;
+			buildPhases = (
+				D632F5BC2E6506AC002C347C /* Sources */,
+				D632F5BD2E6506AC002C347C /* Frameworks */,
+				D632F5BE2E6506AC002C347C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D632F5C22E6506AC002C347C /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				D632F5C32E6506AC002C347C /* TwitterCounterIOSTaskTests */,
+			);
+			name = TwitterCounterIOSTaskTests;
+			packageProductDependencies = (
+			);
+			productName = TwitterCounterIOSTaskTests;
+			productReference = D632F5C02E6506AC002C347C /* TwitterCounterIOSTaskTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		D632F5C92E6506AC002C347C /* TwitterCounterIOSTaskUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D632F5DB2E6506AC002C347C /* Build configuration list for PBXNativeTarget "TwitterCounterIOSTaskUITests" */;
+			buildPhases = (
+				D632F5C62E6506AC002C347C /* Sources */,
+				D632F5C72E6506AC002C347C /* Frameworks */,
+				D632F5C82E6506AC002C347C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D632F5CC2E6506AC002C347C /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				D632F5CD2E6506AC002C347C /* TwitterCounterIOSTaskUITests */,
+			);
+			name = TwitterCounterIOSTaskUITests;
+			packageProductDependencies = (
+			);
+			productName = TwitterCounterIOSTaskUITests;
+			productReference = D632F5CA2E6506AC002C347C /* TwitterCounterIOSTaskUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D632F5A22E6506AA002C347C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					D632F5A92E6506AA002C347C = {
+						CreatedOnToolsVersion = 16.2;
+					};
+					D632F5BF2E6506AC002C347C = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = D632F5A92E6506AA002C347C;
+					};
+					D632F5C92E6506AC002C347C = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = D632F5A92E6506AA002C347C;
+					};
+				};
+			};
+			buildConfigurationList = D632F5A52E6506AA002C347C /* Build configuration list for PBXProject "TwitterCounterIOSTask" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = D632F5A12E6506AA002C347C;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				D632F6732E650FED002C347C /* XCRemoteSwiftPackageReference "IQKeyboardManager" */,
+				D6180A4B2E675B6D00A44178 /* XCRemoteSwiftPackageReference "TwitterAPIKit" */,
+				D6180A4E2E67B66900A44178 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = D632F5AB2E6506AA002C347C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D632F5A92E6506AA002C347C /* TwitterCounterIOSTask */,
+				D632F5BF2E6506AC002C347C /* TwitterCounterIOSTaskTests */,
+				D632F5C92E6506AC002C347C /* TwitterCounterIOSTaskUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D632F5A82E6506AA002C347C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D632F5BE2E6506AC002C347C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D632F5C82E6506AC002C347C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D632F5A62E6506AA002C347C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D632F5BC2E6506AC002C347C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D632F5C62E6506AC002C347C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D632F5C22E6506AC002C347C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D632F5A92E6506AA002C347C /* TwitterCounterIOSTask */;
+			targetProxy = D632F5C12E6506AC002C347C /* PBXContainerItemProxy */;
+		};
+		D632F5CC2E6506AC002C347C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D632F5A92E6506AA002C347C /* TwitterCounterIOSTask */;
+			targetProxy = D632F5CB2E6506AC002C347C /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		D632F5D42E6506AC002C347C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BGWT5349A7;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TwitterCounterIOSTask/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = SwiftApp.TwitterCounterIOSTask;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D632F5D52E6506AC002C347C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BGWT5349A7;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TwitterCounterIOSTask/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = SwiftApp.TwitterCounterIOSTask;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		D632F5D62E6506AC002C347C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		D632F5D72E6506AC002C347C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		D632F5D92E6506AC002C347C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BGWT5349A7;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = SwiftApp.TwitterCounterIOSTaskTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TwitterCounterIOSTask.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TwitterCounterIOSTask";
+			};
+			name = Debug;
+		};
+		D632F5DA2E6506AC002C347C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BGWT5349A7;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = SwiftApp.TwitterCounterIOSTaskTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TwitterCounterIOSTask.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TwitterCounterIOSTask";
+			};
+			name = Release;
+		};
+		D632F5DC2E6506AC002C347C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BGWT5349A7;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = SwiftApp.TwitterCounterIOSTaskUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = TwitterCounterIOSTask;
+			};
+			name = Debug;
+		};
+		D632F5DD2E6506AC002C347C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = BGWT5349A7;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = SwiftApp.TwitterCounterIOSTaskUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = TwitterCounterIOSTask;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		D632F5A52E6506AA002C347C /* Build configuration list for PBXProject "TwitterCounterIOSTask" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D632F5D62E6506AC002C347C /* Debug */,
+				D632F5D72E6506AC002C347C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D632F5D32E6506AC002C347C /* Build configuration list for PBXNativeTarget "TwitterCounterIOSTask" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D632F5D42E6506AC002C347C /* Debug */,
+				D632F5D52E6506AC002C347C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D632F5D82E6506AC002C347C /* Build configuration list for PBXNativeTarget "TwitterCounterIOSTaskTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D632F5D92E6506AC002C347C /* Debug */,
+				D632F5DA2E6506AC002C347C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D632F5DB2E6506AC002C347C /* Build configuration list for PBXNativeTarget "TwitterCounterIOSTaskUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D632F5DC2E6506AC002C347C /* Debug */,
+				D632F5DD2E6506AC002C347C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		D6180A4B2E675B6D00A44178 /* XCRemoteSwiftPackageReference "TwitterAPIKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/mironal/TwitterAPIKit";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.2.3;
+			};
+		};
+		D6180A4E2E67B66900A44178 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.2.0;
+			};
+		};
+		D632F6732E650FED002C347C /* XCRemoteSwiftPackageReference "IQKeyboardManager" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/hackiftekhar/IQKeyboardManager.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 8.0.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		D6180A4C2E675C3F00A44178 /* TwitterAPIKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D6180A4B2E675B6D00A44178 /* XCRemoteSwiftPackageReference "TwitterAPIKit" */;
+			productName = TwitterAPIKit;
+		};
+		D6180A4F2E67B6AF00A44178 /* FirebaseAI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D6180A4E2E67B66900A44178 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAI;
+		};
+		D6180A512E67B6AF00A44178 /* FirebaseAnalytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D6180A4E2E67B66900A44178 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalytics;
+		};
+		D6180A532E67B6AF00A44178 /* FirebaseAnalyticsCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D6180A4E2E67B66900A44178 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalyticsCore;
+		};
+		D6180A552E67B6AF00A44178 /* FirebaseAnalyticsIdentitySupport */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D6180A4E2E67B66900A44178 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAnalyticsIdentitySupport;
+		};
+		D6180A572E67B6AF00A44178 /* FirebaseAppCheck */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D6180A4E2E67B66900A44178 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAppCheck;
+		};
+		D6180A592E67B6AF00A44178 /* FirebaseAppDistribution-Beta */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D6180A4E2E67B66900A44178 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = "FirebaseAppDistribution-Beta";
+		};
+		D6180A5B2E67B6AF00A44178 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D6180A4E2E67B66900A44178 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		D6180A5D2E67B6AF00A44178 /* FirebaseAuthCombine-Community */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D6180A4E2E67B66900A44178 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = "FirebaseAuthCombine-Community";
+		};
+		D6180A5F2E67B6AF00A44178 /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D6180A4E2E67B66900A44178 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		D6180A612E67B6AF00A44178 /* FirebaseCrashlytics */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D6180A4E2E67B66900A44178 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCrashlytics;
+		};
+		D6180A632E67B6AF00A44178 /* FirebaseDatabase */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D6180A4E2E67B66900A44178 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseDatabase;
+		};
+		D6180A652E67B6AF00A44178 /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D6180A4E2E67B66900A44178 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		D6180A672E67B6AF00A44178 /* FirebaseFirestoreCombine-Community */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D6180A4E2E67B66900A44178 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = "FirebaseFirestoreCombine-Community";
+		};
+		D6180A692E67B6AF00A44178 /* FirebaseFunctions */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D6180A4E2E67B66900A44178 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFunctions;
+		};
+		D6180A6B2E67B6AF00A44178 /* FirebaseFunctionsCombine-Community */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D6180A4E2E67B66900A44178 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = "FirebaseFunctionsCombine-Community";
+		};
+		D6180A6D2E67B6AF00A44178 /* FirebaseInAppMessaging-Beta */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D6180A4E2E67B66900A44178 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = "FirebaseInAppMessaging-Beta";
+		};
+		D6180A6F2E67B6AF00A44178 /* FirebaseInstallations */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D6180A4E2E67B66900A44178 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseInstallations;
+		};
+		D6180A712E67B6AF00A44178 /* FirebaseMessaging */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D6180A4E2E67B66900A44178 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseMessaging;
+		};
+		D6180A732E67B6AF00A44178 /* FirebaseMLModelDownloader */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D6180A4E2E67B66900A44178 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseMLModelDownloader;
+		};
+		D6180A752E67B6AF00A44178 /* FirebasePerformance */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D6180A4E2E67B66900A44178 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebasePerformance;
+		};
+		D6180A772E67B6B000A44178 /* FirebaseRemoteConfig */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D6180A4E2E67B66900A44178 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseRemoteConfig;
+		};
+		D6180A792E67B6B000A44178 /* FirebaseStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D6180A4E2E67B66900A44178 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseStorage;
+		};
+		D6180A7B2E67B6B000A44178 /* FirebaseStorageCombine-Community */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D6180A4E2E67B66900A44178 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = "FirebaseStorageCombine-Community";
+		};
+		D61C59842E664F32002860AC /* SharedUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = SharedUI;
+		};
+		D632F6752E6510D6002C347C /* IQKeyboardManagerSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D632F6732E650FED002C347C /* XCRemoteSwiftPackageReference "IQKeyboardManager" */;
+			productName = IQKeyboardManagerSwift;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = D632F5A22E6506AA002C347C /* Project object */;
+}
